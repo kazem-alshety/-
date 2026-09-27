@@ -1,0 +1,6 @@
+{
+  "name": "AluWood CAD Pro - ورشة الألمنيوم والأخشاب 2D/3D",
+  "description": "برنامج تصميم وتفصيل ومحاكاة 2D و 3D للأبواب والشبابيك ومقاطع الألمنيوم والأخشاب، مع تحسين قص ذكي لتقليل الهدر، حصر الكميات والتكاليف، وتصدير DXF",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
